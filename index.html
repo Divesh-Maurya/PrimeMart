@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeMart - Premium E-Commerce Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">PrimeMart</div>
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Search for products...">
+            <button id="search-btn">Search</button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#deals">Deals</a></li>
+                <li><a href="#cart">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover Premium Quality</h1>
+            <p>Shop the finest products with cutting-edge design and unbeatable prices.</p>
+            <a href="#products" class="btn">Explore Now</a>
+        </div>
+        <div class="hero-3d">
+            <div class="cube">
+                <div class="face front"></div>
+                <div class="face back"></div>
+                <div class="face right"></div>
+                <div class="face left"></div>
+                <div class="face top"></div>
+                <div class="face bottom"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="categories" class="categories">
+        <h2>Shop by Category</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=200&h=200&fit=crop" alt="Electronics">
+                <h3>Electronics</h3>
+            </div>
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200&h=200&fit=crop" alt="Fashion">
+                <h3>Fashion</h3>
+            </div>
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=200&h=200&fit=crop" alt="Home">
+                <h3>Home & Garden</h3>
+            </div>
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=200&h=200&fit=crop" alt="Sports">
+                <h3>Sports</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="featured-products">
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+            <div class="product-card" data-id="1">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=300&fit=crop" alt="Wireless Headphones">
+                <h3>Premium Wireless Headphones</h3>
+                <div class="rating">★★★★★ (4.8)</div>
+                <p class="price">$199.99</p>
+                <p class="description">High-quality sound with noise cancellation and 30-hour battery life.</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product-card" data-id="2">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop" alt="Smart Watch">
+                <h3>Designer Smart Watch</h3>
+                <div class="rating">★★★★☆ (4.5)</div>
+                <p class="price">$299.99</p>
+                <p class="description">Stylish smartwatch with health tracking and premium design.</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product-card" data-id="3">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=300&h=300&fit=crop" alt="Gaming Laptop">
+                <h3>High-Performance Gaming Laptop</h3>
+                <div class="rating">★★★★★ (4.9)</div>
+                <p class="price">$1299.99</p>
+                <p class="description">Powerful laptop for gaming and professional work with RGB lighting.</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product-card" data-id="4">
+                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=300&fit=crop" alt="Luxury Handbag">
+                <h3>Luxury Leather Handbag</h3>
+                <div class="rating">★★★★☆ (4.6)</div>
+                <p class="price">$349.99</p>
+                <p class="description">Elegant handbag made from genuine leather with premium craftsmanship.</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product-card" data-id="5">
+                <img src="https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=300&h=300&fit=crop" alt="Fitness Tracker">
+                <h3>Advanced Fitness Tracker</h3>
+                <div class="rating">★★★★★ (4.7)</div>
+                <p class="price">$149.99</p>
+                <p class="description">Track your fitness goals with heart rate monitoring and GPS.</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product-card" data-id="6">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=300&h=300&fit=crop" alt="Coffee Maker">
+                <h3>Premium Coffee Maker</h3>
+                <div class="rating">★★★★☆ (4.4)</div>
+                <p class="price">$89.99</p>
+                <p class="description">Brew perfect coffee every morning with this sleek, programmable machine.</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="deals" class="deals">
+        <h2>Hot Deals</h2>
+        <div class="deal-grid">
+            <div class="deal-card">
+                <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=250&h=250&fit=crop" alt="Electronics Deal">
+                <h3>50% Off Electronics</h3>
+                <p>Limited time offer on select electronics.</p>
+                <a href="#" class="btn">Shop Deal</a>
+            </div>
+            <div class="deal-card">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=250&h=250&fit=crop" alt="Fashion Deal">
+                <h3>Buy One Get One Free</h3>
+                <p>On fashion items. Don't miss out!</p>
+                <a href="#" class="btn">Shop Deal</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 PrimeMart. All rights reserved. | Premium E-Commerce Experience</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
